@@ -6,7 +6,6 @@ import img2 from '../../assets/images/RG-3 (2).jpg';
 import img3 from '../../assets/images/RG-3 (3).png';
 import img4 from '../../assets/images/RG-3 (4).png';
 
-
 import avatarYazid from '../../assets/images/leaders/yazid.jpg';
 import avatarIdris from '../../assets/images/leaders/idris.jpg';
 import avatarBDM from '../../assets/images/leaders/bdm.jpg';
@@ -130,7 +129,6 @@ const knowMore = () => {
   return (
     <section id="about" className="py-20 bg-gradient-to-b from-green-50 to-emerald-50">
       <div className="container mx-auto px-4 md:px-6">
-        {/* Header Section */}
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -143,7 +141,6 @@ const knowMore = () => {
           </h2>
           
           <article className="prose lg:prose-xl max-w-none">
-            {/* Image Carousel */}
             <div className="float-none md:float-right md:ml-8 md:mb-4 w-full md:w-1/2 rounded-xl overflow-hidden relative">
               <div className="relative aspect-video">
                 {images.map((image, index) => (
@@ -158,7 +155,6 @@ const knowMore = () => {
                   />
                 ))}
                 
-                {/* Navigation Dots */}
                 <div className="absolute bottom-4 left-0 right-0 flex justify-center gap-2">
                   {images.map((_, index) => (
                     <button
@@ -173,7 +169,6 @@ const knowMore = () => {
               </div>
             </div>
 
-            {/* Text that wraps around the image */}
             <div className="mt-4 md:mt-0 font-serif">
               <p className="text-xl text-gray-600 text-justify">
                 At Ripple Green, we are deeply committed to the Sustainable Development Goals (SDGs), 
@@ -194,13 +189,12 @@ const knowMore = () => {
           </article>
         </motion.div>
 
-        {/* Stats Section */}
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.2 }}
           viewport={{ once: true }}
-          className="w-full py-12 px-4 my-16" // Added background and padding
+          className="w-full py-12 px-4 my-16" 
         >
           <div className="container mx-auto">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
@@ -214,7 +208,6 @@ const knowMore = () => {
           </div>
         </motion.div>
 
-        {/* Tab Navigation */}
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -241,7 +234,6 @@ const knowMore = () => {
           })}
         </motion.div>
 
-        {/* Tab Content */}
         <motion.div 
           key={activeTab}
           initial={{ opacity: 0, y: 20 }}
@@ -287,7 +279,6 @@ const knowMore = () => {
           </div>
         </motion.div>
 
-        {/* Team Preview */}
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
